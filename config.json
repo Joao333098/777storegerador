@@ -1,0 +1,7 @@
+{
+  "telegram_token": "YOUR_TELEGRAM_TOKEN",
+  "payment_token": "YOUR_PAYMENT_TOKEN",
+  "api_key": "YOUR_SMS_API_KEY",
+  "number_cost": 5,
+  "payment_amount": 1000
+}

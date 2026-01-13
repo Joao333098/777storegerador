@@ -1,0 +1,14 @@
+{
+  "name": "sms-bot",
+  "version": "1.0.0",
+  "description": "A Telegram bot for selling SMS numbers.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0",
+    "enmap": "^5.9.8",
+    "axios": "^0.21.4"
+  }
+}
