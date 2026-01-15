@@ -1,0 +1,10 @@
+{
+  "telegram_token": "YOUR_TELEGRAM_TOKEN",
+  "owner": "YOUR_OWNER_ID",
+  "port": 8080,
+  "logsauth": "YOUR_LOGS_AUTH_CHANNEL_ID",
+  "sms_api_key": "YOUR_SMS_API_KEY",
+  "number_cost": 1.50,
+  "payment_amount": 5.00,
+  "mercadopago_access_token": "YOUR_MERCADOPAGO_ACCESS_TOKEN"
+}

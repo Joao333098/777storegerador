@@ -1,0 +1,1 @@
+Go to config.json and configure everything that is asked for there.

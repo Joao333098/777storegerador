@@ -1,0 +1,4 @@
+node_modules
+enmap.sqlite
+json.sqlite
+*.log
