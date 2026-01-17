@@ -1,0 +1,11 @@
+{
+  "token": "COLOQUE_SEU_TOKEN_DO_TELEGRAM_BOT_AQUI",
+  "owner": "SEU_ID_DE_USUARIO_TELEGRAM",
+  "port": 8080,
+  "sms_api_key": "SUA_CHAVE_DE_API_DO_SMS24H_AQUI",
+  "mp_acess_token": "SEU_ACCESS_TOKEN_DO_MERCADO_PAGO_AQUI",
+  "webhook_secret": "SEU_SEGREDO_DE_WEBHOOK_AQUI",
+  "webhook_url": "SUA_URL_DE_WEBHOOK_AQUI",
+  "valor_pagamento": 10.00,
+  "custo_numero": 2.50
+}
