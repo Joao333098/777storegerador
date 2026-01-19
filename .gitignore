@@ -1,0 +1,8 @@
+# Dependencies
+/node_modules
+
+# Enmap database
+*.sqlite
+
+# Configuration
+config.json
