@@ -1,0 +1,7 @@
+{
+  "port": 8080,
+  "number_price": 10,
+  "owner_id": "YOUR_DISCORD_USER_ID",
+  "country": "br",
+  "service": "discord"
+}
